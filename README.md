@@ -40,19 +40,16 @@ IBM HR Analytics Employee Attrition dataset from Kaggle. It has 1,470 employees 
 ## Dashboard Preview
 
 **Basic Questions 1 to 5**
-![Basic questions 1 to 5](images/easy_1_5.png)
+![Basic questions 1 to 5](HR_1.png)
 
 **Basic Questions 6 to 10**
-![Basic questions 6 to 10](images/easy_6_10.png)
+![Basic questions 6 to 10](HR_2.png)
 
 **Medium Questions 1 to 5**
-![Medium questions 1 to 5](images/medium_1_5.png)
+![Medium questions 1 to 5](HR_3.png)
 
 **Medium Questions 6 to 10**
-![Medium questions 6 to 10](images/medium_6_10.png)
-
-**Department Details (Drill Through)**
-![Department details](images/department_details.png)
+![Medium questions 6 to 10](HR_4.png)
 
 ## Key Insights
 
